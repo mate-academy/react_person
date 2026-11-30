@@ -12,7 +12,6 @@ export const Person = ({ person }) => {
           ? `${person.partnerName} is my ${partnerRole}`
           : 'I am not married'}
       </p>
-      )
     </section>
   );
 };
