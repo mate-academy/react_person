@@ -3,7 +3,7 @@ export const Person = ({ person }) => {
 
   const textIsMarried = isMarried
     ? `${partnerName} is my
-       ${sex === 'm' ? 'wife' : 'husband'}`
+      ${sex === 'm' ? 'wife' : 'husband'}`
     : 'I am not married';
 
   return (
