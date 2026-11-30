@@ -1,9 +1,10 @@
 export const Person = ({ person }) => {
   const { name, age, sex, isMarried, partnerName } = person;
+  const partnerLabel = sex === 'm' ? 'wife' : 'husband';
 
   const textIsMarried = isMarried
     ? `${partnerName} is my
-      ${sex === 'm' ? 'wife' : 'husband'}`
+      ${partnerLabel}`
     : 'I am not married';
 
   return (
