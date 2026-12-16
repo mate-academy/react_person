@@ -4,7 +4,11 @@ export const Person = ({ person }) => {
       ? `${person.partnerName} is my husband`
       : `${person.partnerName} is my wife`;
 
-  const married = person.isMarried ? husWife : 'I am not married';
+  // prettier-ignore
+  const married =
+    person.isMarried
+      ? husWife
+      : 'I am not married';
 
   return (
     <section className="Person">
